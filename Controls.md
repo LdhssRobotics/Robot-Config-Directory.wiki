@@ -11,4 +11,8 @@
       
 **"Y" button** - Moves slowly forward with raised arms to stack on the COOP zone. Stops once the front limit switch is pushed. Once pushed it will stop and allow you to place totes.     
         
+       
+# Controler 2 (Secondary driver / arm driver) 
+**Left Stick** - Moves the body of the robot (Forward, left, right, diagonal, etc.) 
+        
 
