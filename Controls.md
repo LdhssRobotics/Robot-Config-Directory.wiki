@@ -15,7 +15,7 @@
 # Controler 2 (Secondary driver / arm driver) 
 **Left Stick** - Moves the arms up and down 
     
-**Right Stick** - Unused (Move arms with grater pressision?) 
+**Right Stick** - Moves camera servo up and down  
      
 **"A" button** - Open or close the arms 
         
