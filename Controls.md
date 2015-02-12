@@ -13,6 +13,10 @@
         
        
 # Controler 2 (Secondary driver / arm driver) 
-**Left Stick** - Moves the body of the robot (Forward, left, right, diagonal, etc.) 
+**Left Stick** - Moves the arms up and down 
+    
+**Right Stick** - Unused (Move arms with grater pressision?) 
+     
+**"A" button** - Open or close the arms 
         
 
